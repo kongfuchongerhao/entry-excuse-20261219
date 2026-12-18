@@ -1,3 +1,4 @@
+# One line, written verbatim to entry.txt.
 import os
 
 LINE = (
